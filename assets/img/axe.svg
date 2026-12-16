@@ -29,7 +29,7 @@
      inkscape:document-units="mm"
      inkscape:zoom="2.8756734"
      inkscape:cx="897.00729"
-     inkscape:cy="345.13655"
+     inkscape:cy="66.940843"
      inkscape:window-width="1920"
      inkscape:window-height="1009"
      inkscape:window-x="510"
@@ -209,8 +209,8 @@
     <path
        id="path2"
        style="fill:#d40000;stroke:none;stroke-width:2.19843;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
-       d="m 110.10796,165.22585 c -0.73388,-0.7168 24.52323,-34.1797 54.53495,-45.22189 15.80838,-5.81636 51.61644,-14.51289 51.61644,-14.51289 L 185.95354,83.961262 c -36.78289,4.164837 -79.89331,29.739598 -75.84558,81.264588 z"
-       sodipodi:nodetypes="csccc" />
+       d="m 110.10796,165.22585 c -0.73388,-0.7168 24.52323,-34.1797 54.53495,-45.22189 15.80838,-5.81636 51.61644,-14.51289 51.61644,-14.51289 L 185.95354,83.961262 C 168.85138,71.811569 104.68012,114.34491 110.10796,165.22585 Z"
+       sodipodi:nodetypes="cscsc" />
     <path
        id="path3"
        style="fill:#d40000;stroke:none;stroke-width:0.823669;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
