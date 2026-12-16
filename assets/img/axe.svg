@@ -118,6 +118,11 @@
          d="M -47.29897,173.25602 83.588236,139.02374 61.91346,158.94506 -91.17549,209.42527 Z"
          sodipodi:nodetypes="ccccc" />
       <path
+         id="path21"
+         style="fill:#008000;stroke:#000000;stroke-width:3.14718;stroke-linecap:round;stroke-opacity:1"
+         d="M 25.63455,86.335089 84.468275,132.3179 40.123985,126.58026 -18.917056,71.71293 Z"
+         sodipodi:nodetypes="ccccc" />
+      <path
          id="path16"
          style="fill:#008000;stroke:#000000;stroke-width:3.29191;stroke-linecap:round;stroke-opacity:1"
          d="M -16.1808,92.753122 81.950208,133.90689 38.180011,128.09587 -61.75119,94.385425 Z"
@@ -141,11 +146,6 @@
          id="path20"
          style="fill:#008000;stroke:#000000;stroke-width:3.14718;stroke-linecap:round;stroke-opacity:1"
          d="M 162.28656,87.071149 81.739079,132.3179 104.92166,131.91669 200.94969,88.642299 Z"
-         sodipodi:nodetypes="ccccc" />
-      <path
-         id="path21"
-         style="fill:#008000;stroke:#000000;stroke-width:3.14718;stroke-linecap:round;stroke-opacity:1"
-         d="M 25.63455,86.335089 84.468275,132.3179 40.123985,126.58026 -13.02858,87.906239 Z"
          sodipodi:nodetypes="ccccc" />
       <path
          id="path22"
