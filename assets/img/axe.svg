@@ -29,7 +29,7 @@
      inkscape:document-units="mm"
      inkscape:zoom="0.35945918"
      inkscape:cx="593.94784"
-     inkscape:cy="858.23376"
+     inkscape:cy="635.67719"
      inkscape:window-width="1920"
      inkscape:window-height="1009"
      inkscape:window-x="510"
@@ -38,6 +38,22 @@
      inkscape:current-layer="layer1" />
   <defs
      id="defs1">
+    <linearGradient
+       id="linearGradient25"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#d40000;stop-opacity:1;"
+         offset="0"
+         id="stop25" />
+      <stop
+         style="stop-color:#b90000;stop-opacity:1;"
+         offset="0.48607594"
+         id="stop27" />
+      <stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="1"
+         id="stop26" />
+    </linearGradient>
     <pattern
        inkscape:collect="always"
        xlink:href="#pattern13"
@@ -89,6 +105,17 @@
          style="stroke-width:0.1;stroke-linecap:square;paint-order:markers fill stroke;stop-color:#000000"
          d="m -880.82767,-187.29769 h 1640.84 v 73.28155 h -1640.84 z" />
     </clipPath>
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient25"
+       id="radialGradient26"
+       cx="42.476681"
+       cy="184.93855"
+       fx="42.476681"
+       fy="184.93855"
+       r="174.73791"
+       gradientTransform="matrix(1.8720769,-0.00163853,0.00154621,1.7665939,-80.541628,-141.15477)"
+       gradientUnits="userSpaceOnUse" />
   </defs>
   <g
      inkscape:label="Warstwa 1"
@@ -99,7 +126,7 @@
        id="g24">
       <path
          id="path9"
-         style="fill:#d40000;stroke:#000000;stroke-width:4.99999;stroke-linecap:round;stroke-opacity:1"
+         style="fill:url(#radialGradient26);stroke:#000000;stroke-width:4.99999;stroke-linecap:round;stroke-opacity:1"
          d="m 273.81413,228.91449 c 0,42.07424 -35.98012,102.98316 -62.02083,130.55568 -26.04071,27.57251 -73.79257,72.59673 -113.52936,72.59673 -39.73679,0 -89.69683,-56.06511 -115.73754,-83.63763 -26.04071,-27.57252 -53.18811,-85.5372 -53.18811,-127.61144 1e-5,-84.14847 89.45208,-93.47953 168.92565,-93.47954 79.47357,0 175.55018,17.42772 175.55019,101.5762 z"
          sodipodi:nodetypes="sssssss" />
       <path
