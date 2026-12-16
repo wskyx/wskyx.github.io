@@ -27,9 +27,9 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
-     inkscape:zoom="0.25417602"
-     inkscape:cx="588.17508"
-     inkscape:cy="261.62972"
+     inkscape:zoom="0.35945918"
+     inkscape:cx="593.94784"
+     inkscape:cy="858.23376"
      inkscape:window-width="1920"
      inkscape:window-height="1009"
      inkscape:window-x="510"
@@ -115,7 +115,7 @@
       <path
          id="path15"
          style="fill:#008000;stroke:#000000;stroke-width:4.2474;stroke-linecap:round;stroke-opacity:1"
-         d="M -47.29897,173.25602 80.091953,139.7598 61.91346,158.94506 -91.17549,209.42527 Z"
+         d="M -47.29897,173.25602 83.588236,139.02374 61.91346,158.94506 -91.17549,209.42527 Z"
          sodipodi:nodetypes="ccccc" />
       <path
          id="path16"
@@ -125,22 +125,22 @@
       <path
          id="path17"
          style="fill:#008000;stroke:#000000;stroke-width:3.29191;stroke-linecap:round;stroke-opacity:1"
-         d="m 179.7274,99.377657 -97.578963,37.473463 20.952353,3.57374 122.197,-39.4149 z"
+         d="m 179.7274,99.377657 -93.162606,36.185363 16.535996,4.86184 122.197,-39.4149 z"
          sodipodi:nodetypes="ccccc" />
       <path
          id="path18"
          style="fill:#008000;stroke:#000000;stroke-width:4.35393;stroke-linecap:round;stroke-opacity:1"
-         d="m 217.18176,144.4087 -135.68021,-8.06798 36.95733,19.27573 145.66575,18.82404 z"
+         d="m 217.18176,144.4087 -131.447868,-6.59586 32.724988,17.80361 145.66575,18.82404 z"
          sodipodi:nodetypes="ccccc" />
       <path
          id="path19"
          style="fill:#008000;stroke:#000000;stroke-width:3.6892;stroke-linecap:round;stroke-opacity:1"
-         d="M 181.74889,178.30695 79.860558,140.07703 97.16129,161.72117 212.40132,213.94767 Z"
+         d="m 181.74889,178.30695 -94.527737,-37.86189 9.940137,21.27611 115.24003,52.2265 z"
          sodipodi:nodetypes="ccccc" />
       <path
          id="path20"
          style="fill:#008000;stroke:#000000;stroke-width:3.14718;stroke-linecap:round;stroke-opacity:1"
-         d="M 162.28656,87.071149 81.923094,134.15805 104.92166,131.91669 200.94969,88.642299 Z"
+         d="M 162.28656,87.071149 81.739079,132.3179 104.92166,131.91669 200.94969,88.642299 Z"
          sodipodi:nodetypes="ccccc" />
       <path
          id="path21"
@@ -155,7 +155,7 @@
     </g>
     <g
        id="g23"
-       transform="rotate(45.645404,97.514588,250.7105)">
+       transform="rotate(45.645404,101.06015,242.01253)">
       <path
          id="rect2"
          style="fill:#ff6600;stroke:#000000;stroke-width:5;stroke-linecap:round"
