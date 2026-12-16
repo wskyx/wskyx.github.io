@@ -26,7 +26,7 @@
      inkscape:document-units="mm"
      inkscape:zoom="0.35945918"
      inkscape:cx="148.8347"
-     inkscape:cy="855.4518"
+     inkscape:cy="744.17352"
      inkscape:window-width="1920"
      inkscape:window-height="1009"
      inkscape:window-x="510"
@@ -40,8 +40,8 @@
        xlink:href="#pattern13"
        preserveAspectRatio="xMidYMid"
        id="pattern14"
-       patternTransform="rotate(-90,978.63681,772.68366)"
-       x="0"
+       patternTransform="rotate(90,-685.46065,872.27621)"
+       x="-1"
        y="0" />
     <clipPath
        clipPathUnits="userSpaceOnUse"
