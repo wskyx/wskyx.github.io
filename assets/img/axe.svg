@@ -27,9 +27,9 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
-     inkscape:zoom="2.8756734"
-     inkscape:cx="897.00729"
-     inkscape:cy="66.940843"
+     inkscape:zoom="0.50835204"
+     inkscape:cx="693.4171"
+     inkscape:cy="831.11695"
      inkscape:window-width="1920"
      inkscape:window-height="1009"
      inkscape:window-x="510"
@@ -196,16 +196,19 @@
          d="m 2.14154,208.52766 82.35779,-66.076 -9.42419,25.05952 -93.7398,79.15347 z"
          sodipodi:nodetypes="ccccc" />
     </g>
-    <path
-       id="rect2"
-       style="fill:#ff6600;stroke:#000000;stroke-width:5;stroke-linecap:round"
-       d="m 244.52726,117.69341 c 5.5874,1.38638 10.36002,3.64176 10.54727,10.78761 L -24.916714,402.23439 c -5.677997,-0.98555 -9.097604,-4.6975 -10.547269,-10.78761 z"
-       sodipodi:nodetypes="ccccc" />
-    <path
-       id="rect1"
-       style="fill:#b3b3b3;stroke:#000000;stroke-width:4.22106;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
-       d="m 108.52703,167.47272 c 47.71229,-17.23546 72.74169,5.71494 105.95989,17.45397 l 40.2243,-41.05966 c -14.09568,-23.70061 -41.25143,-52.093973 -62.17329,-68.7509 -31.99133,0.124201 -91.40957,41.58139 -84.0109,92.35659 z"
-       sodipodi:nodetypes="ccccc" />
+    <g
+       id="g40">
+      <path
+         id="rect2"
+         style="fill:#ff6600;stroke:#000000;stroke-width:5;stroke-linecap:round"
+         d="m 244.52726,117.69341 c 5.5874,1.38638 10.36002,3.64176 10.54727,10.78761 L -24.916714,402.23439 c -5.677997,-0.98555 -9.097604,-4.6975 -10.547269,-10.78761 z"
+         sodipodi:nodetypes="ccccc" />
+      <path
+         id="rect1"
+         style="fill:#b3b3b3;stroke:#000000;stroke-width:4.22106;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
+         d="m 108.52703,167.47272 c 47.71229,-17.23546 72.74169,5.71494 105.95989,17.45397 l 40.2243,-41.05966 c -14.09568,-23.70061 -41.25143,-52.093973 -62.17329,-68.7509 -31.99133,0.124201 -91.40957,41.58139 -84.0109,92.35659 z"
+         sodipodi:nodetypes="ccccc" />
+    </g>
     <path
        id="path2"
        style="fill:#d40000;stroke:none;stroke-width:2.19843;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
